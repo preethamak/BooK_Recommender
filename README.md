@@ -1,4 +1,4 @@
-# LLM Semantic Book Recommender
+# LLM Book Recommender
 
 A small project that recommends books using semantic search, zero‑shot categorization, and emotion scoring, with a simple Gradio web UI.
 
@@ -78,8 +78,3 @@ From BK/llm-semantic-book-recommender:
   - README.md (subproject reference)
   - requirements.txt
   - cover-not-found.jpg
-
-
-## Notes
-- If you hit device errors with transformers, switch to device="cpu" in the notebooks.
-- If Chroma locks or caches conflict, stop other Python sessions using the DB and retry.
